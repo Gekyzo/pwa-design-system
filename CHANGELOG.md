@@ -2,6 +2,10 @@
 
 User-visible changes, newest first.
 
+## 0.9.0 - 2026-11-07
+
+- New optional parts of the sidebar from 1024px (LAY-2), for the desktop screens of Bodega: `nav-brand-text` and `nav-brand-note` (a status line with a `--done` dot below the name of the app), `nav-action` (a primary button below the brand), `nav-foot-value` (a value at the end of the foot) and the variant `nav-foot boxed` (the foot as a card). An app opts in by its markup; an app with none of them looks as before.
+
 ## 0.8.1 - 2026-10-30
 
 - With a `header-add`, the `fab` stays hidden from 600px also while the view has a visible `dock-add`. In 0.8.0 the rule that shows the `fab` beside a dock from 600px was more specific and won, so an app with a dock showed both add buttons.

@@ -581,7 +581,18 @@ test('from 1024px the rail is a sidebar at the start of a centred frame', () => 
   assert.equal(valueIn('tokens', ':root', '--frame-max'), '1280px');
   assert.equal(valueIn('tokens', ':root', '--sidebar-width'), '232px');
   const nav = catalog.components.find((part) => part.name === 'nav-bar');
-  assert.deepEqual(nav.parts.map((part) => part.name).sort(), ['nav-brand', 'nav-count', 'nav-foot', 'nav-foot-text', 'nav-item']);
+  assert.deepEqual(nav.parts.map((part) => part.name).sort(), ['nav-action', 'nav-brand', 'nav-brand-note', 'nav-brand-text', 'nav-count', 'nav-foot', 'nav-foot-text', 'nav-foot-value', 'nav-item']);
+});
+
+test('the optional parts of the sidebar show from 1024px only, and nav-foot boxed is a card there (LAY-2)', () => {
+  const hidden = rules.find((rule) => rule.selector.includes('.nav-action') && !mediaOf(rule));
+  assert.ok(hidden);
+  for (const part of ['.nav-brand', '.nav-action', '.nav-foot-value']) assert.ok(hidden.selector.includes(part), part);
+  assert.equal(hidden.declarations.find((d) => d.property === 'display').value, 'none');
+  const wide = (selector) => rules.find((rule) => rule.selector === selector && mediaOf(rule) === '@media (min-width: 1024px)');
+  assert.equal(wide('.nav-bar > .nav-action:not([hidden])')?.declarations.find((d) => d.property === 'display').value, 'flex');
+  assert.equal(wide('.nav-bar > .nav-foot.boxed:not([hidden])')?.declarations.find((d) => d.property === 'background').value, 'var(--surface-2)');
+  assert.equal(wide('.nav-brand-note::before')?.declarations.find((d) => d.property === 'background').value, 'var(--done)');
 });
 
 test('from 600px the header and main share one side padding from --gutter and --page-max', () => {

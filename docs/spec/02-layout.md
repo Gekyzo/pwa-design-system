@@ -25,7 +25,11 @@ areas and the pane layout.
   sidebar at the start of the frame. The sidebar shows the optional `nav-brand` on top (the mark
   and the name of the app), one row per section with its icon and its name, the current one on a
   pill, an optional `nav-count` at the end of a row, and an optional `nav-foot` at the foot (its
-  icon from 600px, with its text from 1024px). No rule moves the rail with the hand. The toast and
+  icon from 600px, with its text from 1024px). Optional parts an app opts into by its markup, all
+  from 1024px only: `nav-brand-text` holds the name with a status line `nav-brand-note` below it
+  (after a `--done` dot); `nav-action` is a primary button below the brand; `nav-foot-value` is a
+  value at the end of the foot; the variant `nav-foot boxed` draws the foot as a card on
+  `--surface-2` with a `--line` edge. An app with none of them looks as before. No rule moves the rail with the hand. The toast and
   the add button clear the rail and the end margin of the frame. The app pads its body on the rail
   side and on the end margin. Below 600px the add button is the `dock-add` of the dock when the
   view has a visible one; the `fab` does not show then. From 600px the dock does not show; the add
