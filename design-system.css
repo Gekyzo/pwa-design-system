@@ -17,7 +17,7 @@
     --text: light-dark(#0a0a0a, #ffffff);
     --muted: light-dark(#5f5f5f, #b4b4b4); /* second text, idle icons */
     --line: light-dark(#e6e5e2, #232321); /* borders and separators */
-    --control: light-dark(#d4d3cf, #3d3d3a); /* the border of an input or an outline button */
+    --control: light-dark(#8a8985, #6b6b67); /* the border of an input or an outline button */
     /* Colour roles. An app sets --primary and --done to its brand in its own tokens layer. */
     --primary: light-dark(#141414, #ffffff); /* the one main action of a view */
     --on-primary: light-dark(#ffffff, #0a0a0a); /* text on --primary */

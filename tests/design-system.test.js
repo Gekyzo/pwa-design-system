@@ -88,7 +88,7 @@ test('role tokens hold the Ledger values', () => {
     '--surface': 'light-dark(#ffffff, #191918)',
     '--surface-2': 'light-dark(#eeedea, #232321)',
     '--line': 'light-dark(#e6e5e2, #232321)',
-    '--control': 'light-dark(#d4d3cf, #3d3d3a)',
+    '--control': 'light-dark(#8a8985, #6b6b67)',
     '--text': 'light-dark(#0a0a0a, #ffffff)',
     '--muted': 'light-dark(#5f5f5f, #b4b4b4)',
     '--primary': 'light-dark(#141414, #ffffff)',

@@ -2,6 +2,10 @@
 
 User-visible changes, newest first.
 
+## 0.9.1 - 2026-12-10
+
+- `--control` is `light-dark(#8a8985, #6b6b67)`, up from `#d4d3cf` / `#3d3d3a`. The border of an input or an outline button now has 3:1 contrast on `--bg` and `--surface` (WCAG 1.4.11).
+
 ## 0.9.0 - 2026-11-07
 
 - New optional parts of the sidebar from 1024px (LAY-2), for the desktop screens of Bodega: `nav-brand-text` and `nav-brand-note` (a status line with a `--done` dot below the name of the app), `nav-action` (a primary button below the brand), `nav-foot-value` (a value at the end of the foot) and the variant `nav-foot boxed` (the foot as a card). An app opts in by its markup; an app with none of them looks as before.
